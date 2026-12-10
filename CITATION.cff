@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you reuse this material, please cite it as below."
+title: "EDIH Corsica.ai — Public-facing code canon"
+authors:
+  - name: "EDIH Corsica.ai"
+license: EUPL-1.2
+repository-code: "https://github.com/EDIHCorsica-ai/canon"
+url: "https://www.corsica.ai"
+version: "1.0.0"
+date-released: "2026-12-10"
