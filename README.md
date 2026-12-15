@@ -9,10 +9,10 @@ The AI prototypes delivered to beneficiaries under the "Test before invest" serv
 | # | Repository | Original prototype | Form | Licence |
 |---|---|---|---|---|
 | 01 | [2024-controle-flux-factures](https://github.com/EDIHCorsica-ai/2024-controle-flux-factures) | Invoice flow checking — health insurance | Executable code | EUPL-1.2 |
-| 02 | [2026-tri-optique-vision-application](https://github.com/EDIHCorsica-ai/2026-tri-optique-vision-application) | Optical sorting by computer vision — CROC project (Aflokkat-MIRA) | Executable code (embedded application, Rust) | EUPL-1.2 |
+| 02 | [2026-tri-optique-vision-application](https://github.com/EDIHCorsica-ai/2026-tri-optique-vision-application) and [2026-tri-optique-vision](https://github.com/EDIHCorsica-ai/2026-tri-optique-vision) | Optical sorting by computer vision — CROC project (Aflokkat-MIRA) | Executable code: embedded application (Rust); labelling and training (Python) | EUPL-1.2 |
 | 03 | [2026-analyse-appels-commerciaux](https://github.com/EDIHCorsica-ai/2026-analyse-appels-commerciaux) | Sales call analysis — PRAGMA SAS (YourCall) | Executable code | Apache-2.0 |
 | 04 | [2026-orchestration-appels-urgence](https://github.com/EDIHCorsica-ai/2026-orchestration-appels-urgence) | Emergency call orchestration | Architecture sheet | EUPL-1.2 |
-| 05 | [2026-projection-tarification-sante](https://github.com/EDIHCorsica-ai/2026-projection-tarification-sante) | Health insurance projection and pricing | Architecture sheet | EUPL-1.2 |
+| 05 | [2026-projection-tarification-sante](https://github.com/EDIHCorsica-ai/2026-projection-tarification-sante) | Health insurance projection and pricing | Executable code on fictitious data, plus architecture sheet | EUPL-1.2 |
 
 ## Publication rules
 
