@@ -26,7 +26,7 @@ Each repository lists explicitly "What is not in this repository".
 
 ## Long-term availability
 
-Each tagged version is archived on Zenodo with its own DOI. Maintenance is provided by Aflokkat during Phase 2 of EDIH Corsica.ai (grant agreement No. 101330245); Phase 2 prototypes will add new examples under the same rules.
+Every change is kept in the public history of each repository. Maintenance is provided by Aflokkat during Phase 2 of EDIH Corsica.ai (grant agreement No. 101330245); Phase 2 prototypes will add new examples under the same rules.
 
 ## Funding
 
